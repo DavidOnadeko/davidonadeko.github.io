@@ -1,1 +1,0 @@
-# davidonadeko.github.io
