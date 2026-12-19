@@ -1,28 +1,71 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width" />
-        <title> Home </title>
-    </head>
-    <body style="background-color: #99C2A7;">
-        <header>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="projects.html">Projects</a></li>
-            </ul>
-        </header>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David O. | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <a class="logo" href="index.html">Home</a>
+      <ul class="nav">
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener">Resume<small>(pdf)</small></a></li>
+      </ul>
+    </aside>
 
-        <section>
-            <h1> <center>David Onadeko</center> </h1>
-            <h2 style="font-size: 20px;">
-                <center>davidonadeko04@gmail.com <a href="https://www.linkedin.com/in/david-onadeko">LinkedIn</a></center>
-            </h2>
-            <p>
-                <center>MIT EECS Student</center>
-            </p>
-        </section>
+    <main class="main">
+      <h1 class="title">David Onadeko</h1>
 
-    </body>
+      <div class="ticker"><span>*** WELCOME TO MY PAGE *** ENGINEERING / EMBEDDED / HARDWARE *** THANKS FOR VISITING ***</span></div>
+
+      <div class="contact-row">
+        <a class="btn" href="mailto:you@example.com">email</a>
+        <a class="btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">linkedin</a>
+        <a class="btn" href="https://www.youtube.com/@your-channel" target="_blank" rel="noopener">youtube</a>
+      </div>
+
+      <section class="intro">
+        <div class="photo"><img src="images/me.png" alt="David O." onerror="this.replaceWith(document.createTextNode('add images/portrait.jpg'))"></div>
+        <div>
+          <h2>David O.</h2>
+          <p>Recent MIT EECS graduate interested in AI, Hardware, Biotech, Signal Processing</p>
+        </div>
+      </section>
+
+      <hr class="dividing_line">
+
+      <section class="carousel" aria-label="Featured projects">
+        <button class="arrow" id="prev" aria-label="Previous projects">&#9664;</button>
+        <div class="viewport"><div class="track" id="track">
+          <a class="tile" href="projects.html#project1"><span class="tag">Project</span><img src="images/project1.jpg" alt="" onerror="this.style.display='none'"><span class="cap">Project 1</span></a>
+          <a class="tile" href="projects.html#project2"><span class="tag">Project</span><img src="images/project2.jpg" alt="" onerror="this.style.display='none'"><span class="cap">Project 2</span></a>
+          <a class="tile" href="projects.html#project3"><span class="tag">Project</span><img src="images/project3.jpg" alt="" onerror="this.style.display='none'"><span class="cap">Project 3</span></a>
+          <a class="tile" href="projects.html#project4"><span class="tag">Project</span><img src="images/project4.jpg" alt="" onerror="this.style.display='none'"><span class="cap">Project 4</span></a>
+          <a class="tile" href="projects.html#project5"><span class="tag">Project</span><img src="images/project5.jpg" alt="" onerror="this.style.display='none'"><span class="cap">Project 5</span></a>
+          <a class="tile" href="projects.html#project6"><span class="tag">Project</span><img src="images/project6.jpg" alt="" onerror="this.style.display='none'"><span class="cap">Project 6</span></a>
+        </div></div>
+        <button class="arrow" id="next" aria-label="Next projects">&#9654;</button>
+      </section>
+      <h2 class="section-title">Projects</h2>
+
+      <section class="skills" aria-label="Skills">
+        <div class="skills-track" id="skills-track">
+          <div class="skill"><img src="images/python.png" alt="PYTHON" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'PYTHON'}))"></div>
+          <div class="skill"><img src="images/c.png" alt="C" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'C'}))"></div>
+          <div class="skill"><img src="images/systemverilog.png" alt="SYSTEMVERILOG" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'SYSTEMVERILOG'}))"></div>
+          <div class="skill"><span>VERILOG</span></div>
+          <div class="skill"><span>GIT</span></div>
+          <div class="skill"><span>LINUX</span></div>
+          <div class="skill"><span>MATLAB</span></div>
+        </div>
+      </section>
+      <h2 class="section-title">Skills</h2>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
 </html>
